@@ -2,9 +2,7 @@
 
 
 
-- 🔭 I’m currently studying in University
-- 🌱 I’m currently learning Chinese Studies, AI and analyzing BigData
+- 🔭 I graduated University
+- 🌱 I learned Chinese Studies, AI and analyzing BigData in University
 - 📫 How to reach me: uakpuak@gmail.com <- This is my business mail
 - 😄 Pronouns: hee-mo
-- ⚡ Fun fact: I speak Chinese better than English, except for my native language. Korean.
-
