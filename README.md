@@ -1,37 +1,35 @@
 # Hello, I'm Hemoglobin 👋
 
-An Indie developer from Korea
+Indie developer from Korea.
 
 ## About me
-- 🎓 B.A. in Chinese Studies & B.S. in AI/Big Data (Aug 2026)
-- 🔍 Interested in making LLMs respond faster on limited hardware
-- 📊 Data collection, preprocessing, analysis and visualization
+- 🎓 Studied Chinese Studies and AI/Big Data, graduated in August 2026
+- 📱 Currently focused on app development
+- 🔍 Interested in making local LLMs respond faster on limited hardware
+- 📊 Also experienced in data preprocessing, analysis and visualization
 - 🗣️ Korean (native), Chinese (HSK 5), English (learning)
 - 📫 Contact: uakpuak@email.com
 
 ## Projects
-### Kasha (in progress)
-A local LLM character that plays riichi mahjong.
-- Built a practice simulator where she discards tiles and completes hands
-- `Python` `Local LLM`  
+### Jupjup Diary (줍줍일지) / In internal testing on Google Play
+A free Android habit tracker with a focus timer. While you focus, a little acorn character goes on an adventure in the forest and brings something back for you.
 
+`HTML` `CSS` `JavaScript` `Android WebView` · [Web demo](https://hemo0223.github.io/jubjub_project/)
 
-### [jubjub Project (줍줍일지)](https://github.com/Hemo0223/jubjub_project)
-**In internal testing on Google Play**
-A free Android habit tracker where an acorn character goes on an adventure while you focus.
-- Fixed or open-ended focus timer, with random items to collect in a forest log
-- Stamp board that counts only the days you did something, so missed days leave no gaps
-- Records stay on the device, with JSON file backup and restore
-- Built in vanilla JavaScript with no libraries, with pixel art drawn in code as SVG
-- Packaged with Android Studio, using a JavaScript bridge for native file saving
-- `HTML` `CSS` `JavaScript` `Android WebView`
+### Kasha · In progress
+A cheerful, mahjong-obsessed AI character that runs on a local LLM and plays riichi mahjong.
 
-### [Cyber Digital Alter](https://github.com/Hemo0223/wicca-cyber-altar)
-An interactive altar web app, with logic tests automated through GitHub Actions.
-- `HTML` `JavaScript` `GitHub Actions`
+`Python` `Local LLM`
+
+### Movie Genre Analysis
+A look at which genres dominate IMDb's Top 1000 movies in each decade.
+
+`Python` `pandas` `Matplotlib` · [Code](https://github.com/Hemo0223/Portfolio/tree/main/movie-genre-analysis)
+
+➡️ More in my [portfolio](https://github.com/Hemo0223/Portfolio) (Korean)
 
 ## Tech stack
-- **Languages:** Python, JavaScript, Java, C
-- **Web:** HTML, CSS
-- **Tools:** Git, GitHub Actions
-- **Data:** pandas, NumPy, Matplotlib
+- **Languages:** Python, JavaScript, Java, C, R
+- **Web & app:** HTML, CSS, Android WebView
+- **Data:** pandas, Matplotlib, MySQL
+- **Tools:** Android Studio, GitHub, Linux
