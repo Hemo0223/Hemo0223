@@ -2,6 +2,8 @@
 
 
 
+-  Hi there!
+
 
 -  I graduated University at 2026
 -  I learned Chinese Studies, AI BigData in University
