@@ -1,10 +1,14 @@
-## Hemo0223
-
-
-
--  Hi there!
+## Welcome to my Github!
 
 
 -  I graduated University at 2026
 -  I learned Chinese Studies, AI BigData in University
 -  How to reach me: uakpuak@gmail.com <- This is my business mail
+
+
+### Tech stact
+#### Language 
+-  Python
+-  Java / JavaScript
+-  C
+-  pip
