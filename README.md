@@ -22,9 +22,9 @@ Indie developer from Korea.
 ### Jupjup Diary (줍줍일지) / In internal testing on Google Play
 A free Android habit tracker with a focus timer. While you focus, a little acorn character goes on an adventure in the forest and brings something back for you.
 
-`HTML` `CSS` `JavaScript` `Android WebView` · [Web demo](https://hemo0223.github.io/jubjub_project/)
+`HTML` `CSS` `JavaScript` `Android WebView` / [Web demo](https://hemo0223.github.io/jubjub_project/)
 
-### Kasha · In progress
+### Kasha / In progress
 A cheerful, mahjong-obsessed AI character that runs on a local LLM and plays riichi mahjong.
 
 `Python` `Local LLM`
@@ -32,4 +32,4 @@ A cheerful, mahjong-obsessed AI character that runs on a local LLM and plays rii
 ### Movie Genre Analysis
 A look at which genres dominate IMDb's Top 1000 movies in each decade.
 
-`Python` `pandas` `Matplotlib` · [Code](https://github.com/Hemo0223/Portfolio/tree/main/movie-genre-analysis)
+`Python` `pandas` `Matplotlib` / [Code](https://github.com/Hemo0223/Portfolio/tree/main/movie-genre-analysis)
