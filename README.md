@@ -10,6 +10,14 @@ Indie developer from Korea.
 - 🗣️ Korean (native), Chinese (HSK 5), English (learning)
 - 📫 Contact: uakpuak@email.com
 
+## Tech stack
+- **Languages:** Python, JavaScript, Java, C, R
+- **Web & app:** HTML, CSS, Android WebView
+- **Data:** pandas, Matplotlib, MySQL
+- **Tools:** Android Studio, GitHub, Linux
+
+## my [portfolio](https://github.com/Hemo0223/Portfolio) (Korean)
+
 ## Projects
 ### Jupjup Diary (줍줍일지) / In internal testing on Google Play
 A free Android habit tracker with a focus timer. While you focus, a little acorn character goes on an adventure in the forest and brings something back for you.
@@ -25,11 +33,3 @@ A cheerful, mahjong-obsessed AI character that runs on a local LLM and plays rii
 A look at which genres dominate IMDb's Top 1000 movies in each decade.
 
 `Python` `pandas` `Matplotlib` · [Code](https://github.com/Hemo0223/Portfolio/tree/main/movie-genre-analysis)
-
-➡️ More in my [portfolio](https://github.com/Hemo0223/Portfolio) (Korean)
-
-## Tech stack
-- **Languages:** Python, JavaScript, Java, C, R
-- **Web & app:** HTML, CSS, Android WebView
-- **Data:** pandas, Matplotlib, MySQL
-- **Tools:** Android Studio, GitHub, Linux
